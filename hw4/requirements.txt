@@ -1,0 +1,8 @@
+google-genai
+groq
+datasets
+gepa==0.1.4
+numpy
+pandas
+matplotlib
+scikit-learn
